@@ -7,7 +7,7 @@ export const employers: Employer[] = [
     title: 'Code Founder',
     link: 'https://meetmaro.com/',
     location: 'Remote',
-    timeline: '2024 - Present',
+    timeline: 'Present',
     icon: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrdYE-3JetXbzIk0KYoW89mmqAiycG_bNO0A&s',
     bulletPoints: [
       'Founded and engineered a full-stack education technology platform serving K-12 mental health screening across multiple school districts, building a Node.js/TypeScript API, two React/TypeScript frontends, and AWS infrastructure (EC2, RDS, Lambda, Cognito) with Terraform IaC and CI/CD automation.',
@@ -78,7 +78,7 @@ export const employers: Employer[] = [
     link: 'https://www.troyweb.com/',
     location: 'Remote',
     icon: 'https://media.glassdoor.com/sqll/2079767/troy-web-consulting-squarelogo-1538159465847.png',
-    timeline: '2024 - Present',
+    timeline: '2024 - 2025',
     description:
       'Lead contributor on a suite of C#/.NET Framework/React MVC applications empowering oil drilling operations across the United States. Collaborate with a team of 5 developers to deliver a wide range of resources to the web portals by implementing scalable API infrastructure integrated with a number of third party resources.',
     bulletPoints: [
