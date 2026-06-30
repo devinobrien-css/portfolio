@@ -123,8 +123,8 @@ export const WorkCard = ({ employer, initialOpen, index }: WorkCardProps) => {
                 </div>
               )}
 
-              {/* Key Achievements — hidden for now */}
-              {false && employer.bulletPoints && (
+              {/* Key Achievements — hidden for now
+              {employer.bulletPoints && (
                 <div className='mb-6'>
                   <h4 className='mb-3 flex items-center gap-2 text-sm font-semibold text-neutral-700 dark:text-neutral-300'>
                     <Icon icon='ph:star' className='size-4' />
@@ -142,6 +142,7 @@ export const WorkCard = ({ employer, initialOpen, index }: WorkCardProps) => {
                   </div>
                 </div>
               )}
+              */}
             </div>
           </div>
 
