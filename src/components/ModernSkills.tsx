@@ -490,24 +490,14 @@ export const ModernSkills = () => {
             </p>
             <div className='flex flex-col gap-4 sm:flex-row sm:justify-center'>
               <a
-                href="mailto:devinobrien@icloud.com?subject=Project%20Inquiry&body=Hi%20Devin,%0D%0A%0D%0AI'm%20interested%20in%20discussing%20a%20project%20with%20you.%20Here%20are%20the%20details:%0D%0A%0D%0AProject%20Type:%20%0D%0ABudget:%20%0D%0ATimeline:%20%0D%0A%0D%0APlease%20let%20me%20know%20when%20you're%20available%20for%20a%20call."
+                href='https://www.linkedin.com/in/obrien-devin/'
+                target='_blank'
+                rel='noopener noreferrer'
                 className='group relative overflow-hidden rounded-lg bg-blue-600 px-8 py-4 font-semibold text-white transition-all hover:scale-105 hover:bg-blue-700 hover:shadow-lg dark:bg-neutral-900 dark:text-white dark:hover:bg-neutral-800'
               >
                 <span className='relative z-10 flex items-center gap-2'>
                   <Icon icon='ph:chat-circle' className='size-5' />
                   Start a Project
-                </span>
-              </a>
-              <a
-                href="https://access-portfolio-images.s3.amazonaws.com/Devin+P+O'Brien.pdf"
-                target='_blank'
-                rel='noopener noreferrer'
-                download="Devin P. O'Brien Resume"
-                className='group rounded-lg border-2 border-white/30 px-8 py-4 font-semibold text-white transition-all hover:scale-105 hover:border-white hover:bg-white/10 dark:border-neutral-300 dark:text-neutral-900 dark:hover:border-neutral-900 dark:hover:bg-neutral-100'
-              >
-                <span className='flex items-center gap-2'>
-                  <Icon icon='ph:download' className='size-5' />
-                  View Resume
                 </span>
               </a>
             </div>

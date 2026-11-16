@@ -28,11 +28,6 @@ export const OrganizationStructuredData = ({
       logo: logo,
       description: description,
       sameAs: sameAs,
-      contactPoint: {
-        '@type': 'ContactPoint',
-        email: 'devinobrien@icloud.com',
-        contactType: 'customer support',
-      },
     };
 
     // Add the structured data to the page
@@ -70,7 +65,6 @@ export const MyOrganizationSchema = () => {
       sameAs={[
         'https://www.linkedin.com/in/obrien-devin/',
         'https://github.com/devinobrien-css',
-        'https://www.instagram.com/devinobrien/',
       ]}
     />
   );

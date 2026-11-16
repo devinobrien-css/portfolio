@@ -91,28 +91,12 @@ export const Navigation = () => {
             className='mx-auto size-20 rounded object-cover md:size-32'
           />
           <h1 className='py-1 text-center text-lg'>Devin O'Brien</h1>
-          <a
-            href='mailto:devinobrien@icloud.com'
-            className='text-center text-paynes-grey underline'
-          >
-            devinobrien@icloud.com
-          </a>
-
-          <a
-            href="https://access-portfolio-images.s3.amazonaws.com/Devin+P+O'Brien.pdf"
-            download="Devin P. O'Brien"
-            className='text-center text-paynes-grey underline'
-            target='_blank'
-          >
-            download my resume
-          </a>
 
           <hr className='my-2 border-tiffany-blue' />
 
           <NavButton text='Home' to='/' />
           <NavButton text='Projects' to='/projects' />
           <NavButton text='Skills' to='/skills' />
-          <NavButton text='About' to='/personality' />
 
           <hr className='my-2 border-tiffany-blue' />
 

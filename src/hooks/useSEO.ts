@@ -102,8 +102,6 @@ export const useSEO = (seoProps: SEOProps = {}) => {
 
     // Enhanced Twitter Card tags
     updateMetaTag('twitter:card', 'summary_large_image');
-    updateMetaTag('twitter:site', '@devinobrien');
-    updateMetaTag('twitter:creator', '@devinobrien');
     updateMetaTag('twitter:title', optimizedTitle);
     updateMetaTag('twitter:description', description);
     updateMetaTag('twitter:image', image);
@@ -238,13 +236,6 @@ export const pageSEO = {
     type: "profile",
     section: "About",
     tags: ["Biography", "Career", "Education", "Experience"]
-  },
-  personality: {
-    title: "Personality & Interests | Devin O'Brien - Beyond the Code",
-    description: "Discover Devin O'Brien's personality, interests, and life beyond software engineering. Hobbies, passions, and what drives innovation in tech.",
-    keywords: "Devin O'Brien Personality, Software Engineer Interests, Tech Hobbies, Personal Life, Innovation, Creativity, Problem Solving",
-    type: "profile",
-    section: "Personality"
   },
   docs: {
     title: "Component Library | Devin O'Brien Development Documentation",

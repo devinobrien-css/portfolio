@@ -6,7 +6,7 @@ export const Footer = () => {
   return (
     <footer className='border-t border-neutral-200 bg-neutral-50 text-neutral-600 dark:border-neutral-800 dark:bg-neutral-950 dark:text-neutral-400'>
       <div className='mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8'>
-        <div className='grid grid-cols-1 gap-8 md:grid-cols-4'>
+        <div className='grid grid-cols-1 gap-8 md:grid-cols-3'>
           {/* Brand Section */}
           <div className='md:col-span-2'>
             <h1 className='mb-4 text-3xl font-bold text-neutral-900 dark:text-white'>
@@ -38,16 +38,6 @@ export const Footer = () => {
               >
                 <Icon
                   icon='akar-icons:github-fill'
-                  className='size-5 text-neutral-600 transition-colors group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white'
-                />
-              </a>
-              <a
-                aria-label="Email Devin O'Brien"
-                href='mailto:devinobrien@icloud.com'
-                className='group rounded-full bg-neutral-200 p-3 transition-all hover:scale-110 hover:bg-neutral-300 dark:bg-neutral-800 dark:hover:bg-neutral-700'
-              >
-                <Icon
-                  icon='line-md:email'
                   className='size-5 text-neutral-600 transition-colors group-hover:text-neutral-900 dark:text-neutral-400 dark:group-hover:text-white'
                 />
               </a>
@@ -99,30 +89,6 @@ export const Footer = () => {
                 >
                   Contact
                 </a>
-              </li>
-            </ul>
-          </div>
-
-          {/* Contact Info */}
-          <div>
-            <h3 className='mb-4 text-lg font-semibold text-neutral-800 dark:text-white'>
-              Get In Touch
-            </h3>
-            <ul className='space-y-3'>
-              <li className='flex items-center gap-3'>
-                <Icon icon='ph:envelope' className='size-4 text-neutral-500' />
-                <a
-                  href='mailto:devinobrien@icloud.com'
-                  className='text-neutral-500 transition-colors hover:text-blue-600 dark:text-neutral-400 dark:hover:text-white'
-                >
-                  devinobrien@icloud.com
-                </a>
-              </li>
-              <li className='flex items-center gap-3'>
-                <Icon icon='ph:map-pin' className='size-4 text-neutral-500' />
-                <span className='text-neutral-500 dark:text-neutral-400'>
-                  New York, USA
-                </span>
               </li>
             </ul>
           </div>

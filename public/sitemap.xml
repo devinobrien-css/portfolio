@@ -40,26 +40,6 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- About/Personality Page -->
-  <url>
-    <loc>https://devinobrien.netlify.app/about</loc>
-    <lastmod>2025-07-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://access-portfolio-images.s3.amazonaws.com/IMG_5394.jpg</image:loc>
-      <image:title>Devin O'Brien Personal Photo</image:title>
-    </image:image>
-  </url>
-
-  <!-- Alternative About URL -->
-  <url>
-    <loc>https://devinobrien.netlify.app/personality</loc>
-    <lastmod>2025-07-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
   <!-- Documentation/Component Library -->
   <url>
     <loc>https://devinobrien.netlify.app/docs</loc>

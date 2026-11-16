@@ -37,35 +37,7 @@ export const ModernCTA = () => {
             </div>
 
             {/* Action Cards */}
-            <div className='mt-12 grid gap-8 md:grid-cols-2'>
-              {/* Email Card */}
-              <div className='group relative overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-50 p-8 transition-all hover:border-neutral-300 dark:border-neutral-800 dark:bg-neutral-800/50 dark:hover:border-neutral-700'>
-                <div className='relative z-10'>
-                  <div className='mb-6 inline-flex rounded-full bg-neutral-100 p-4 dark:bg-neutral-700'>
-                    <Icon
-                      icon='ph:envelope'
-                      className='size-8 text-neutral-700 dark:text-neutral-300'
-                    />
-                  </div>
-
-                  <h3 className='mb-4 text-2xl font-bold text-neutral-900 dark:text-white'>
-                    Send me an Email
-                  </h3>
-
-                  <p className='mb-6 text-neutral-600 dark:text-neutral-400'>
-                    Reach out directly to discuss your project requirements or
-                    any questions you might have.
-                  </p>
-
-                  <a
-                    href="mailto:devinobrien@icloud.com?subject=Project%20Inquiry&body=Hi%20Devin,%0D%0A%0D%0AI'm%20interested%20in%20discussing%20a%20project%20with%20you."
-                    className='inline-flex items-center gap-2 rounded-lg bg-blue-600 px-6 py-3 font-medium text-white transition-colors hover:bg-blue-700'
-                  >
-                    <Icon icon='ph:envelope-simple' className='size-5' />
-                    Email Me
-                  </a>
-                </div>
-              </div>
+            <div className='mx-auto mt-12 max-w-xl'>
 
               {/* Contact Form Card */}
               <div className='group relative overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-50 p-8 transition-all hover:border-neutral-300 dark:border-neutral-800 dark:bg-neutral-800/50 dark:hover:border-neutral-700'>

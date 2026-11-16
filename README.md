@@ -91,4 +91,4 @@ This app is open-source and available under the [MIT License](LICENSE).
 
 ## Contact
 
-For any inquiries or feedback regarding the application, please reach out to us at my [email](mailto:devinobrien@icloud.com). Thank you for your interest in my Portfolio.
+For any inquiries or feedback regarding the application, please reach out via [LinkedIn](https://www.linkedin.com/in/obrien-devin/). Thank you for your interest in my Portfolio.

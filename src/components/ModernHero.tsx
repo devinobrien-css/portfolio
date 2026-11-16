@@ -187,24 +187,6 @@ export const ModernHero = () => {
               className={`mt-12 flex flex-wrap items-center justify-center gap-4 transition-all delay-800 duration-1000 ${isVisible ? 'translate-y-0 opacity-100' : 'translate-y-8 opacity-0'}`}
             >
               <a
-                href='mailto:devinobrien@icloud.com'
-                className='flex items-center gap-2 text-sm text-neutral-500 transition-colors hover:text-neutral-900 dark:hover:text-white'
-              >
-                <Icon icon='ph:envelope' className='size-4' />
-                devinobrien@icloud.com
-              </a>
-              <span className='text-neutral-300 dark:text-neutral-700'>|</span>
-              <a
-                href="https://access-portfolio-images.s3.amazonaws.com/Devin+P+O'Brien.pdf"
-                target='_blank'
-                rel='noopener noreferrer'
-                className='flex items-center gap-2 text-sm text-neutral-500 transition-colors hover:text-neutral-900 dark:hover:text-white'
-              >
-                <Icon icon='ph:download' className='size-4' />
-                Resume
-              </a>
-              <span className='text-neutral-300 dark:text-neutral-700'>|</span>
-              <a
                 href='https://www.linkedin.com/in/obrien-devin/'
                 target='_blank'
                 rel='noopener noreferrer'

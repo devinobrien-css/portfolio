@@ -18,6 +18,3 @@ Crawl-delay: 1
 
 # Sitemap location
 Sitemap: https://devinobrien.netlify.app/sitemap.xml
-
-# Contact information
-# For questions about crawling: devinobrien@icloud.com

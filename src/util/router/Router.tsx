@@ -8,7 +8,6 @@ import { Docs } from '../../pages/Docs/Docs';
 import { Projects } from '../../pages/Projects/Projects';
 import { Skills } from '../../pages/Skills/Skills';
 import { ModernNavigation } from '../../components/ModernNavigation';
-import { Personality } from '../../pages/Personality/Personality';
 import { useEffect } from 'react';
 
 const PageWithNav = ({ children }: { children: React.ReactNode }) => {
@@ -47,22 +46,6 @@ const router = createBrowserRouter([
     element: (
       <PageWithNav>
         <Skills />
-      </PageWithNav>
-    ),
-  },
-  {
-    path: '/about',
-    element: (
-      <PageWithNav>
-        <Personality />
-      </PageWithNav>
-    ),
-  },
-  {
-    path: '/personality',
-    element: (
-      <PageWithNav>
-        <Personality />
       </PageWithNav>
     ),
   },

@@ -486,7 +486,9 @@ export const Projects = () => {
             <div className='flex flex-col gap-4 sm:flex-row sm:justify-center'>
               {' '}
               <a
-                href="mailto:devinobrien@icloud.com?subject=Project%20Inquiry&body=Hi%20Devin,%0D%0A%0D%0AI'm%20interested%20in%20discussing%20a%20project%20with%20you."
+                href='https://www.linkedin.com/in/obrien-devin/'
+                target='_blank'
+                rel='noopener noreferrer'
                 className='group relative overflow-hidden rounded-lg bg-blue-600 px-8 py-4 font-semibold text-white transition-all hover:scale-105 hover:bg-blue-700 hover:shadow-lg dark:bg-neutral-900 dark:text-white dark:hover:bg-neutral-800'
               >
                 {' '}
