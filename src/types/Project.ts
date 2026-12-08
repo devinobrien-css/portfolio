@@ -40,5 +40,8 @@ export interface GithubProject {
 
   featured?: boolean;
 
+  /** Screenshot of the live site, shown on hover. Not the stock `image`. */
+  preview?: string;
+
   skills: Skill[];
 }

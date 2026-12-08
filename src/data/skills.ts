@@ -19,10 +19,6 @@ export const frontendFrameworks = [
     title: 'Next.js',
     icon: 'logos:nextjs-icon',
   },
-  {
-    title: 'Flutter',
-    icon: 'logos:flutter',
-  },
 ];
 
 export const backendFrameworks = [
@@ -35,16 +31,12 @@ export const backendFrameworks = [
     title: 'Express',
   },
   {
-    icon: 'logos:django',
-    title: 'Django',
-  },
-  {
     icon: 'logos:flask',
     title: 'Flask',
   },
   {
     icon: 'logos:spring-icon',
-    title: 'Springboot',
+    title: 'Spring Boot',
   },
   {
     title: 'ASP.NET',
@@ -53,6 +45,14 @@ export const backendFrameworks = [
   {
     title: 'Laravel',
     icon: 'logos:laravel',
+  },
+  {
+    icon: 'logos:graphql',
+    title: 'GraphQL',
+  },
+  {
+    icon: 'logos:prisma',
+    title: 'Prisma',
   },
 ];
 
@@ -97,14 +97,6 @@ export const languages = [
   //   icon: 'vscode-icons:file-type-swift',
   //   title: 'Swift',
   // },
-  {
-    icon: 'vscode-icons:file-type-kotlin',
-    title: 'Kotlin',
-  },
-  {
-    icon: 'logos:dart',
-    title: 'Dart',
-  },
   // {
   //   icon: 'vscode-icons:file-type-rust',
   //   title: 'Rust',
@@ -117,10 +109,6 @@ export const languages = [
   //   icon: 'vscode-icons:file-type-cpp',
   //   title: 'C++',
   // },
-  {
-    icon: 'vscode-icons:file-type-assembly',
-    title: 'Assembly',
-  },
 ];
 
 export const styles = [
@@ -133,24 +121,12 @@ export const styles = [
     title: 'SASS',
   },
   {
-    icon: 'vscode-icons:file-type-less',
-    title: 'LESS',
-  },
-  {
     title: 'Tailwind CSS',
     icon: 'logos:tailwindcss',
   },
   {
     title: 'Bootstrap',
     icon: 'logos:bootstrap',
-  },
-  {
-    title: 'Materialize',
-    icon: 'logos:materializecss',
-  },
-  {
-    title: 'Ant Design',
-    icon: 'logos:ant-design',
   },
 ];
 
@@ -179,22 +155,6 @@ export const databases = [
     icon: 'skill-icons:dynamodb-dark',
     title: 'DynamoDB',
   },
-  {
-    icon: 'logos:cassandra',
-    title: 'Cassandra',
-  },
-  {
-    icon: 'logos:couchdb',
-    title: 'CouchDB',
-  },
-  {
-    icon: 'logos:neo4j',
-    title: 'Neo4j',
-  },
-  {
-    title: 'MariaDB',
-    icon: 'logos:mariadb',
-  },
 ];
 
 export const infrastructure = [
@@ -215,8 +175,8 @@ export const infrastructure = [
     icon: 'logos:nginx',
   },
   {
-    title: 'Apache',
-    icon: 'logos:apache',
+    icon: 'logos:terraform-icon',
+    title: 'Terraform',
   },
 ];
 
@@ -228,14 +188,6 @@ export const cloudServices = [
   {
     title: 'Azure',
     icon: 'logos:azure',
-  },
-  {
-    title: 'Google Cloud',
-    icon: 'logos:google-cloud',
-  },
-  {
-    title: 'Heroku',
-    icon: 'logos:heroku',
   },
   {
     title: 'Netlify',

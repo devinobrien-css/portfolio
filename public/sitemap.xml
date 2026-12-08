@@ -40,12 +40,4 @@
     <priority>0.8</priority>
   </url>
 
-  <!-- Documentation/Component Library -->
-  <url>
-    <loc>https://devinobrien.netlify.app/docs</loc>
-    <lastmod>2025-07-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-
 </urlset>

@@ -6,16 +6,18 @@ export const employers: Employer[] = [
     shortName: 'Maro for Schools',
     title: 'Code Founder',
     link: 'https://meetmaro.com/',
+    preview: '/previews/maro.jpg',
     location: 'Remote',
     timeline: 'Present',
     icon: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrdYE-3JetXbzIk0KYoW89mmqAiycG_bNO0A&s',
     bulletPoints: [
-      'Founded and engineered a full-stack education technology platform serving K-12 mental health screening across multiple school districts, building a Node.js/TypeScript API, two React/TypeScript frontends, and AWS infrastructure (EC2, RDS, Lambda, Cognito) with Terraform IaC and CI/CD automation.',
-      'Designed and implemented complex clinical screening workflows including multi-tenant parent consent management, real-time assessment sessions via Socket.IO, configurable risk thresholds, and automated referral pipelines — enabling schools to efficiently screen and support thousands of students.',
-      'Established engineering standards and developer tooling including domain-driven module architecture, Prisma ORM data layer, comprehensive documentation systems, and custom agentic CLI workflows for code review, PR preparation, and deployment — accelerating team velocity and enforcing quality across four repositories.',
+      'Founded and engineered a K-12 mental health screening platform that school districts use to screen and support thousands of students.',
+      'Built its API and web applications in TypeScript, React and Node.js, deployed on AWS with infrastructure as code and CI/CD.',
+      'Designed the clinical screening workflows: parent consent, live assessment sessions, configurable risk thresholds and automated referrals.',
+      'Set the engineering standards and developer tooling, including agentic CLI workflows for code review, PR preparation and deployment.',
     ],
     description:
-      'Founded and engineered a full-stack education technology platform serving K-12 mental health screening across multiple school districts, building a Node.js/TypeScript API, two React/TypeScript frontends, and AWS infrastructure (EC2, RDS, Lambda, Cognito) with Terraform IaC and CI/CD automation. Showcase proficiency across multiple UI frameworks including React, Vue, Angular, and Svelte, actively contributing to the creation of intuitive, responsive, and user-friendly interfaces.',
+      'Founded and engineered a K-12 mental health screening platform that school districts use to screen and support thousands of students.',
     skills: [
       {
         name: 'React',
@@ -26,35 +28,11 @@ export const employers: Employer[] = [
         icon: '',
       },
       {
-        name: 'AWS',
-        icon: '',
-      },
-      {
         name: 'Node.js',
         icon: '',
       },
       {
-        name: 'Express',
-        icon: '',
-      },
-      {
-        name: 'PostgreSQL',
-        icon: '',
-      },
-      {
-        name: 'Docker',
-        icon: '',
-      },
-      {
-        name: 'Prisma',
-        icon: '',
-      },
-      {
-        name: 'Socket.IO',
-        icon: '',
-      },
-      {
-        name: 'Terraform',
+        name: 'AWS',
         icon: '',
       },
       {
@@ -72,6 +50,69 @@ export const employers: Employer[] = [
     ],
   },
   {
+    name: 'NeuroExed Lab',
+    shortName: 'NeuroExed',
+    title: 'Code Founder & Lead Developer',
+    link: 'https://neuroexed.com/',
+    preview: '/previews/neuroexed.jpg',
+    location: 'Albany, NY',
+    timeline: '2019 - Present',
+    icon: '/neuroexed-logo.svg',
+    description:
+      "Reduced technology spend by ~70%. Develop and manage the Center for Neuroscience and Experiential Education's web presence.",
+    bulletPoints: [
+      "Cut the lab's monthly hosting costs by 70% by moving its resources to AWS.",
+      'Designed and built a Python API on AWS Lambda behind API Gateway inside a VPC.',
+      "Sole engineer and code owner for the lab's five React and WordPress sites.",
+    ],
+    skills: [
+      {
+        name: 'React',
+        icon: '',
+      },
+      {
+        name: 'TypeScript',
+        icon: '',
+      },
+      {
+        name: 'Tailwind',
+        icon: '',
+      },
+      {
+        name: 'AWS',
+        icon: '',
+      },
+      {
+        name: 'Python',
+        icon: '',
+      },
+      {
+        name: 'DynamoDB',
+        icon: '',
+      },
+      {
+        name: 'API Gateway',
+        icon: '',
+      },
+      {
+        name: 'Lambda',
+        icon: '',
+      },
+      {
+        name: 'S3',
+        icon: '',
+      },
+      {
+        name: 'Netlify',
+        icon: '',
+      },
+      {
+        name: 'JavaScript',
+        icon: '',
+      },
+    ],
+  },
+  {
     name: 'Troy Web Consulting',
     shortName: 'TWC',
     title: 'Full Stack Developer',
@@ -82,9 +123,9 @@ export const employers: Employer[] = [
     description:
       'Lead contributor on a suite of C#/.NET Framework/React MVC applications empowering oil drilling operations across the United States. Collaborate with a team of 5 developers to deliver a wide range of resources to the web portals by implementing scalable API infrastructure integrated with a number of third party resources.',
     bulletPoints: [
-      'Architect and maintain scalable Azure infrastructure including App Services, SQL Databases, and Application Insights to ensure high availability for state-level regulatory compliance applications.',
-      'Implement robust CI/CD pipelines with Azure DevOps, automating deployment processes and ensuring consistent application updates across multiple state-specific environments.',
-      'Develop and enhance C#/.NET applications with Razor Pages, maintaining code quality through comprehensive unit testing and ensuring seamless integration with existing API infrastructure.',
+      'Ran the Azure infrastructure (App Services, SQL Databases, Application Insights) behind state-level regulatory compliance applications.',
+      'Built CI/CD pipelines in Azure DevOps that deploy to each state-specific environment.',
+      'Developed C#/.NET applications with Razor Pages, with unit tests covering their integration with the existing APIs.',
     ],
     skills: [
       {
@@ -116,10 +157,9 @@ export const employers: Employer[] = [
     description:
       'Support over 400,000 users, including patients and members, through ongoing maintenance and enhancement of C#/.NET Framework/React MVC applications. Deliver a wide range of resources to the web portals and mobile applications by implementing scalable API infrastructure in MuleSoft integrated with a number of third party resources and APIs.',
     bulletPoints: [
-      'Support over 400,000 users, including patients and members, through ongoing maintenance and enhancement of C#/.NET Framework/React MVC applications.',
-      'Deliver a wide range of resources to the web portals and mobile applications by implementing scalable API infrastructure in MuleSoft integrated with a number of third party resources and APIs.',
-      'Brought a significant reduction in deployment times (~60%) by implementing parallel execution of jobs in Jenkins.',
-      'Comply with HIPAA, PHI, and HITECH standards through the enforcement of secure development practices.'
+      'Supported 400,000+ patients and members on C#/.NET and React applications, and cut deployment times ~60% by running Jenkins jobs in parallel.',
+      'Built API infrastructure in MuleSoft that connects the web portals and mobile apps to third-party services.',
+      'Kept development compliant with HIPAA, PHI and HITECH requirements.',
     ],
     skills: [
       {
@@ -173,15 +213,16 @@ export const employers: Employer[] = [
     shortName: 'WBD',
     title: 'Full Stack Developer',
     link: 'https://www.warnerbrosdiscovery.com/',
+    via: 'Jahnel Group',
     location: 'Remote',
     icon: 'https://access-portfolio-images.s3.amazonaws.com/wbd-icon',
     timeline: '2024',
     description:
       'Develop and maintain a suite of applications and APIs for the Warner Bros. Discovery contract management platform. Update and maintain database schemas and cloud infrastructure.',
     bulletPoints: [
-      'Spearhead the construction of reusable Angular Typescript components, ensuring consistency across product lines.',
-      'Integrated Splunk with the Java Spring Boot APIs to enhance real-time monitoring and analysis of system logs, thereby minimizing errors within the application.',
-      'Collaborate in the maintenance and enhancement of a complex distributed system hosted in AWS, facilitating a UI that enables seamless connectivity between video distributors and streaming platform clients.',
+      'Maintained a distributed system on AWS and the UI that connects video distributors with streaming platform clients.',
+      'Integrated Splunk with the Java Spring Boot APIs for real-time log monitoring, which made production errors faster to find.',
+      'Built reusable Angular TypeScript components shared across product lines.',
     ],
     skills: [
       {
@@ -223,9 +264,8 @@ export const employers: Employer[] = [
     timeline: '2022 - 2024',
     icon: 'https://access-portfolio-images.s3.amazonaws.com/JG',
     bulletPoints: [
-      'Collaborate effectively across AGILE teams, ranging from 5 to 18 members, to develop robust and scalable solutions.',
-      'Showcase proficiency across multiple UI frameworks including React, Vue, Angular, and Svelte, actively contributing to the creation of intuitive, responsive, and user-friendly interfaces.',
-      'Proactively identify areas for improvement and draft tickets to address them, while also providing mentorship and guidance to fellow team members, fostering a collaborative environment focused on continuous learning.',
+      'Shipped client interfaces in React, Vue, Angular and Svelte on Agile teams of 5 to 18 people.',
+      'Wrote tickets for improvements I found in client codebases and mentored newer developers.',
     ],
     description:
       'Collaborate effectively across AGILE teams, ranging from 5 to 18 members, to develop robust and scalable solutions. Showcase proficiency across multiple UI frameworks including React, Vue, Angular, and Svelte, actively contributing to the creation of intuitive, responsive, and user-friendly interfaces.',
@@ -236,6 +276,10 @@ export const employers: Employer[] = [
       },
       {
         name: 'Vue',
+        icon: '',
+      },
+      {
+        name: 'Svelte',
         icon: '',
       },
       {
@@ -281,65 +325,7 @@ export const employers: Employer[] = [
     ],
   },
   {
-    name: 'NeuroExed Lab',
-    shortName: 'NeuroExed',
-    title: 'Code Founder & Lead Developer',
-    link: 'https://neuroexed.com/',
-    location: 'Albany, NY',
-    timeline: '2019 - Present',
-    icon: '/neuroexed-logo.svg',
-    description:
-      "Reduced technological budget by ~70%. Develop and manage the Center for Neuroscience and Experiantal Education's web presence",
-    bulletPoints: [
-      'Revamped financial strategies, achieving a 70% reduction in monthly expenses by migrating resources and seamlessly transitioning to AWS public cloud solutions.',
-      'Pioneered the design and execution of a highly scalable and cost-efficient Python API, hosted on AWS Lambda and orchestrated through API Gateway within a Virtual Private Cloud (VPC), driving unparalleled resource optimization.',
-      "Established as the sole full-stack engineer and entrusted as the code owner of a dynamic suite of 5  React and Wordpress websites catering to the lab group's diverse needs.",
-    ],
-    skills: [
-      {
-        name: 'React',
-        icon: '',
-      },
-      {
-        name: 'TypeScript',
-        icon: '',
-      },
-      {
-        name: 'Tailwind',
-        icon: '',
-      },
-      {
-        name: 'AWS',
-        icon: '',
-      },
-      {
-        name: 'DynamoDB',
-        icon: '',
-      },
-      {
-        name: 'API Gateway',
-        icon: '',
-      },
-      {
-        name: 'Lambda',
-        icon: '',
-      },
-      {
-        name: 'S3',
-        icon: '',
-      },
-      {
-        name: 'Netlify',
-        icon: '',
-      },
-      {
-        name: 'Javascript',
-        icon: '',
-      },
-    ],
-  },
-  {
-    name: 'Content Critical Sol.',
+    name: 'Content Critical Solutions',
     shortName: 'CCS',
     title: 'Associate Developer',
     link: 'https://contentcritical.com/',
@@ -349,9 +335,9 @@ export const employers: Employer[] = [
     description:
       "Built a GUI to track their manufactoring floor's processing, simplifying factory operation. The app powered the organization behind EZ Pass and NYS Ballot printing and mailing.",
     bulletPoints: [
-      'Led the construction of a web application that facilitated the oversight of over 10,000 weekly print jobs.',
-      'Reduced manufacturing floor labor by ~%30 by delivering  a PHP-based web-portal for the live tracking of orders.',
-      'Constructed a Python API integrated with a 3rd party QR scanning service to track shipping and handling of jobs, easing the workload for management and floor workers.',
+      'Reduced manufacturing floor labor by ~30% with a PHP portal for live order tracking.',
+      'Led the build of a web application for tracking more than 10,000 print jobs a week.',
+      'Built a Python API on a third-party QR scanning service to track jobs through shipping and handling.',
     ],
     skills: [
       {
@@ -387,9 +373,9 @@ export const employers: Employer[] = [
     description:
       'Maintained a C# ASP.NET server. Constructed self-generating unit tests using the T4 templating engine. Developed an XML parser to extract data from a proprietary file format.',
     bulletPoints: [
-      'Constructed self-generating unit tests using the T4 templating engine, reducing the time required for manual testing significantly.',
-      'Designed and implemented an XML parser to extract data from a proprietary file format, enhancing the efficiency of data processing.',
-      'Collaborated with a team of 5 developers to maintain and enhance a C# ASP.NET server, ensuring the seamless operation of the platform.',
+      'Generated unit tests with the T4 templating engine, cutting manual testing time.',
+      'Wrote an XML parser to extract data from a proprietary file format.',
+      'Maintained a C# ASP.NET server with a team of five developers.',
     ],
     skills: [
       {

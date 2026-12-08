@@ -1,179 +1,310 @@
-@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Code+Pro:wght@300&family=Lato:ital,wght@0,100;0,300;0,400;0,700;1,300;1,400&family=Montserrat:wght@200;300;400&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
+  /* Palette as RGB channels (see tailwind.config.js). Every text colour is
+   * WCAG AA on both paper and sunk, in both schemes: faint 4.6:1 light,
+   * 5.3:1 dark. */
   :root {
-    --color-primary: 37 99 235; /* blue-600 — single accent */
-    --color-primary-light: 59 130 246; /* blue-500 */
-    --color-secondary: 64 64 64; /* neutral-700 */
-    --color-accent: 37 99 235; /* blue-600 — matches primary */
-    --color-background: 250 250 250; /* neutral-50 */
-    --color-surface: 255 255 255; /* white */
-    --color-surface-secondary: 245 245 245; /* neutral-100 */
-    --color-text-primary: 23 23 23; /* neutral-900 */
-    --color-text-secondary: 115 115 115; /* neutral-500 */
-    --color-border: 229 229 229; /* neutral-200 */
+    color-scheme: light;
+    --paper: 247 246 242; /* #F7F6F2 */
+    --sunk: 238 236 230; /* #EEECE6 */
+    --rule: 222 219 211; /* #DEDBD3 */
+    --hair: 184 180 170; /* #B8B4AA */
+    --faint: 114 111 104; /* #726F68 */
+    --muted: 103 101 95; /* #67655F */
+    --ink: 27 27 25; /* #1B1B19 */
   }
 
-  .dark {
-    --color-primary: 59 130 246; /* blue-500 — accent in dark */
-    --color-primary-light: 96 165 250; /* blue-400 */
-    --color-secondary: 163 163 163; /* neutral-400 */
-    --color-accent: 59 130 246; /* blue-500 */
-    --color-background: 10 10 10; /* neutral-950 */
-    --color-surface: 23 23 23; /* neutral-900 */
-    --color-surface-secondary: 38 38 38; /* neutral-800 */
-    --color-text-primary: 250 250 250; /* neutral-50 */
-    --color-text-secondary: 163 163 163; /* neutral-400 */
-    --color-border: 64 64 64; /* neutral-700 */
+  /* Warm near-black, not a stock grey: the same paper, with the lights off. */
+  @media screen and (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --paper: 22 22 20; /* #161614 */
+      --sunk: 30 30 27; /* #1E1E1B */
+      --rule: 44 43 39; /* #2C2B27 */
+      --hair: 74 72 66; /* #4A4842 */
+      --faint: 142 138 129; /* #8E8A81 */
+      --muted: 163 160 151; /* #A3A097 */
+      --ink: 236 234 228; /* #ECEAE4 */
+    }
+
+    /* Screenshots of light sites glare on a dark page. The variable lets
+     * images that also use a filter utility (grayscale) keep the dimming. */
+    img {
+      --tw-brightness: brightness(0.85);
+      filter: brightness(0.85);
+    }
+  }
+
+  html {
+    @apply bg-paper text-ink antialiased;
+    font-feature-settings: 'kern', 'liga';
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply font-sans text-body;
+  }
+
+  ::selection {
+    @apply bg-ink text-paper;
+  }
+
+  :focus-visible {
+    outline: 1.5px solid rgb(var(--ink));
+    outline-offset: 3px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* Even out heading lines; avoid one-word last lines in running text. */
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+
+  .font-mono {
+    font-variant-numeric: tabular-nums;
   }
 }
 
-/* Modern grid pattern */
-.bg-grid-pattern {
-  background-image: linear-gradient(
-      rgba(var(--color-text-primary), 0.05) 1px,
-      transparent 1px
-    ),
-    linear-gradient(
-      90deg,
-      rgba(var(--color-text-primary), 0.05) 1px,
-      transparent 1px
-    );
-  background-size: 50px 50px;
+/* ---------------------------------------------------------------------------
+ * Page transitions (View Transitions API, via react-router's
+ * unstable_viewTransition). The header is named so it holds still while the
+ * page under it cross-fades. Browsers without support just navigate.
+ * ------------------------------------------------------------------------- */
+.site-header {
+  view-transition-name: site-header;
 }
 
-/* Glassmorphism effect */
-.glass {
-  background: rgba(var(--color-surface), 0.7);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(var(--color-border), 0.2);
+/* The old page fades out; the new one plays its own entrance (below), so
+ * its snapshot is not faded as well. */
+::view-transition-old(root) {
+  animation: 140ms ease-in both vt-out;
 }
 
-/* Light mode specific glassmorphism */
-.light-glass {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(8px);
-  border: 1px solid rgba(226, 232, 240, 0.4);
-  box-shadow:
-    0 4px 6px -1px rgba(0, 0, 0, 0.05),
-    0 2px 4px -1px rgba(0, 0, 0, 0.03);
+::view-transition-new(root) {
+  animation: none;
 }
 
-/* Subtle border accent */
-.gradient-border {
-  position: relative;
-  border: 1px solid rgba(var(--color-border), 0.5);
+@keyframes vt-out {
+  to {
+    opacity: 0;
+  }
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
+/* "All 9 projects" on the home page grows into the Projects title. Both
+ * snapshots keep their aspect ratio and scale from the left edge, so the
+ * text grows rather than stretching. */
+::view-transition-group(projects-title) {
+  animation-duration: 340ms;
+  animation-timing-function: cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
-::-webkit-scrollbar-track {
-  background: rgba(0, 0, 0, 0.1);
+::view-transition-old(projects-title),
+::view-transition-new(projects-title) {
+  inline-size: auto;
+  block-size: 100%;
+  animation-duration: 340ms;
 }
 
-::-webkit-scrollbar-thumb {
-  background: #a3a3a3;
-  border-radius: 4px;
+/* When only one side has the name (any other way in or out of Projects),
+ * behave like the rest of the page. */
+@media (prefers-reduced-motion: no-preference) {
+  ::view-transition-old(projects-title):only-child {
+    animation: 140ms ease-in both vt-out;
+  }
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: #737373;
+::view-transition-new(projects-title):only-child {
+  animation: none;
 }
 
-/* Smooth scrolling */
-html {
-  scroll-behavior: smooth;
-}
-
-/* Mobile optimizations */
-@media (max-width: 768px) {
-  .mobile-optimized {
-    padding: 1rem;
-    font-size: 0.9rem;
+/* ---------------------------------------------------------------------------
+ * Entrance: one short sequence per page, above the fold only, in reading
+ * order. Each element sets --enter (see components/motion.ts); steps are
+ * 80ms apart. Rules draw from the left; text rises 6px as it fades in.
+ * Nothing is tied to scroll.
+ * ------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  .enter {
+    animation: enter 560ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: calc(var(--enter, 0) * 80ms + 60ms);
   }
 
-  .mobile-hero-text {
-    font-size: 2.5rem;
-    line-height: 1.2;
+  .rule-draw {
+    transform-origin: left center;
+    animation: rule-draw 900ms cubic-bezier(0.65, 0, 0.25, 1) both;
+    animation-delay: calc(var(--enter, 0) * 80ms);
   }
+}
 
-  /* Improved touch targets */
-  button,
-  a {
-    min-height: 44px;
-    min-width: 44px;
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
   }
+}
 
-  /* Better spacing for mobile */
-  .mobile-section-spacing {
-    padding-top: 2rem;
-    padding-bottom: 2rem;
+@keyframes rule-draw {
+  from {
+    transform: scaleX(0);
   }
+}
 
-  /* Reduce motion for mobile users who prefer it */
-  @media (prefers-reduced-motion: reduce) {
-    * {
-      animation-duration: 0.01ms !important;
-      animation-iteration-count: 1 !important;
-      transition-duration: 0.01ms !important;
+/* Cursor-following screenshot (useHoverPreview). */
+.preview-in {
+  animation: 140ms ease-out both preview-in;
+}
+
+@keyframes preview-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(root),
+  ::view-transition-new(root),
+  ::view-transition-group(projects-title),
+  ::view-transition-old(projects-title),
+  ::view-transition-new(projects-title),
+  .preview-in {
+    animation: none;
+  }
+}
+
+/* "More" toggles open and close smoothly where the browser can animate to
+ * height: auto (interpolate-size + ::details-content). Elsewhere they snap
+ * open, as before. */
+@supports (interpolate-size: allow-keywords) {
+  @media screen and (prefers-reduced-motion: no-preference) {
+    :root {
+      interpolate-size: allow-keywords;
+    }
+
+    details::details-content {
+      block-size: 0;
+      overflow-y: clip;
+      transition:
+        block-size 280ms cubic-bezier(0.2, 0.7, 0.2, 1),
+        content-visibility 280ms allow-discrete;
+    }
+
+    details[open]::details-content {
+      block-size: auto;
     }
   }
 }
 
-/* Dark mode improvements */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text-primary: #f9fafb;
-    --text-secondary: #d1d5db;
-    --bg-primary: #111827;
-    --bg-secondary: #1f2937;
+/* ---------------------------------------------------------------------------
+ * Print: the home page prints as a résumé. Navigation, screenshots and the
+ * contact form drop out; every role's details are opened (see Work.tsx).
+ * ------------------------------------------------------------------------- */
+@media print {
+  @page {
+    margin: 14mm 16mm;
+  }
+
+  html {
+    background: #fff;
+    font-size: 11.5px;
+  }
+
+  main section {
+    padding-top: 0.75rem !important;
+    row-gap: 0.75rem !important;
+  }
+
+  main section li {
+    padding-top: 0.65rem !important;
+    padding-bottom: 0.65rem !important;
+  }
+
+  main section li li {
+    padding: 0 !important;
+  }
+
+  details ul {
+    margin-top: 0.4rem !important;
+  }
+
+  .site-header nav,
+  .site-header > span,
+  footer,
+  details > summary,
+  #sites,
+  #contact {
+    display: none !important;
+  }
+
+  a {
+    text-decoration: none !important;
+  }
+
+  .enter,
+  .rule-draw {
+    animation: none !important;
+  }
+
+  section > h2 {
+    color: #1b1b19;
+    font-weight: 500;
+  }
+
+  /* Keep a section's label on the same page as its first entry. */
+  section {
+    break-inside: avoid-page;
+  }
+
+  #work {
+    break-inside: auto;
+  }
+
+  li {
+    break-inside: avoid;
   }
 }
 
-/* High contrast mode support */
-@media (prefers-contrast: high) {
-  .bg-gradient-to-r {
-    background: solid !important;
+@layer components {
+  /* Plain underlined link: the underline is the affordance, not a colour. */
+  .link {
+    @apply underline decoration-rule decoration-1 underline-offset-[0.2em] transition-colors duration-150 hover:decoration-ink;
   }
 
-  .text-transparent {
-    color: inherit !important;
-    background-clip: unset !important;
+  .muted-link {
+    @apply text-muted transition-colors duration-150 hover:text-ink;
   }
-}
 
-/* Focus improvements for accessibility */
-*:focus-visible {
-  outline: 2px solid #2563eb;
-  outline-offset: 2px;
-  border-radius: 4px;
-}
-
-/* Ensure images are responsive */
-img {
-  max-width: 100%;
-  height: auto;
-}
-
-/* Loading animations */
-@keyframes pulse-fade {
-  0%,
-  100% {
-    opacity: 1;
+  /* Leaves the site: a small arrow after the text that nudges out on hover.
+   * inline-block keeps the link's underline off the arrow; the empty alt
+   * text keeps screen readers from announcing "north east arrow". */
+  .ext::after {
+    content: '\2197';
+    content: '\2197' / '';
+    @apply ml-[0.2em] inline-block text-[0.85em] text-faint transition-transform duration-200 ease-out;
   }
-  50% {
-    opacity: 0.7;
+
+  .ext:hover::after,
+  .group:hover .ext::after {
+    transform: translate(1px, -1px);
   }
 }
 
-.loading-skeleton {
-  animation: pulse-fade 2s ease-in-out infinite;
-  background: linear-gradient(90deg, #f3f4f6 25%, #e5e7eb 50%, #f3f4f6 75%);
-  background-size: 200% 100%;
+@media print {
+  .ext::after {
+    content: none;
+  }
 }

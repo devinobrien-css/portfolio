@@ -14,5 +14,4 @@ export const socials: Social[] = [
     icon: 'line-md:linkedin',
     href: 'https://www.linkedin.com/in/obrien-devin/',
   },
-
 ];
